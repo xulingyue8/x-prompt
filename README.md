@@ -163,10 +163,10 @@ Skill 会自动识别场景，在信息不足时用可勾选选项向你确认�
 ### 示例 1：模糊需求 → 游戏开发提示词
 
 **用户输入：**
-> 想开发一个游戏
+> 我想开发一个游戏
 
 **Skill 行为：**
-先通过选项确认类型、平台、规模、技术偏好，再生成带完整执行守则的高标准开发提示词。
+先给出 4 个可勾选选项（游戏类型 / 平台技术 / 视觉风格 / 交付范围），点选后输出一份零占位符提示词：单文件 HTML5 Canvas、像素风街机、5 档难度、9 条验收用例，以及明确的「不做」清单。完整实测见 [`examples/game.md`](./examples/game.md)。
 
 ### 示例 2：教育课件
 
@@ -176,7 +176,7 @@ Skill 会自动识别场景，在信息不足时用可勾选选项向你确认�
 **经过确认后输出：**
 包含教学目标、受众、结构、风格、验收标准，以及「先对齐再动手」「品味与审美」「零占位符」等执行守则的完整提示词。
 
-两篇**完整前后对比**（原始输入 → 可勾选选项确认 → 零占位符的完整提示词）见 [`examples/education.md`](./examples/education.md) 与 [`examples/development.md`](./examples/development.md)。
+三篇**完整前后对比**（原始输入 → 可勾选选项确认 → 零占位符的完整提示词）见 [`examples/game.md`](./examples/game.md)、[`examples/education.md`](./examples/education.md) 与 [`examples/development.md`](./examples/development.md)。
 
 ---
 
