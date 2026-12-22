@@ -8,6 +8,8 @@
 
 它会把零散、模糊的需求，整理成结构完整、目标清晰、带防跑偏机制的提示词，让主流 AI 工具更容易一次产出接近可用的成品。**一份 `SKILL.md` 可供多个 AI Agent 共用**，不同 Agent 只是读取的目录不一样。
 
+![x-prompt 效果预览](assets/preview.svg)
+
 ---
 
 ## 核心能力
@@ -174,7 +176,7 @@ Skill 会自动识别场景，在信息不足时用可勾选选项向你确认�
 **经过确认后输出：**
 包含教学目标、受众、结构、风格、验收标准，以及「先对齐再动手」「品味与审美」「零占位符」等执行守则的完整提示词。
 
-更多示例见 [`examples/`](./examples/) 目录。
+两篇**完整前后对比**（原始输入 → 可勾选选项确认 → 零占位符的完整提示词）见 [`examples/education.md`](./examples/education.md) 与 [`examples/development.md`](./examples/development.md)。
 
 ---
 
@@ -192,14 +194,21 @@ Skill 会自动识别场景，在信息不足时用可勾选选项向你确认�
 
 ```
 x-prompt/
-├── SKILL.md          # 核心技能文件
+├── SKILL.md          # 核心流程、执行守则与场景模板索引（约 160 行）
 ├── README.md         # 说明文档
 ├── LICENSE           # MIT 许可证
-└── examples/         # 使用示例
-    ├── development.md
-    ├── education.md
-    └── game.md
+├── templates/        # 15 个场景模板，按需读取
+├── examples/         # 完整前后对比示例
+│   ├── development.md
+│   ├── education.md
+│   └── game.md
+├── assets/           # 效果预览图
+│   └── preview.svg
+└── tests/            # 最小回归测试用例
+    └── cases.md
 ```
+
+主文件只保留核心流程与场景索引，15 个模板拆分到 `templates/` 按需加载，减少触发时的上下文占用；未知场景只输出模板提案，不自动改写已安装的 skill 文件。修改后可按 `tests/cases.md` 逐条回归验证。
 
 ---
 
