@@ -1,6 +1,10 @@
 ---
 name: x-prompt
-description: Refine vague or incomplete user prompts into precise, high-standard, production-ready instructions that push AI toward ambitious deliverables instead of small fixes. Includes anti-deviation rules (restate goal first), expert-term questioning, evidence requirements and error-checklist mechanisms. Supports development, writing, analysis, design, marketing, education, product PRD, legal, translation, customer service, resume, meeting notes, creative and general tasks. Triggers include refine prompt, improve prompt, make this clearer, 完善提示词, 优化提示词, 整理需求, 把需求写清楚, x-prompt.
+description: 把模糊、零散的需求整理成结构完整、可直接复制使用的高标准提示词；信息不足时先用可勾选选项确认关键目标，再输出含目标、约束、验收标准与防跑偏守则的完整提示词。用于完善提示词、优化提示词、把需求写清楚、整理需求、refine prompt、improve prompt、make this clearer、x-prompt。只做提示词精修，不代替直接执行任务。
+license: MIT
+metadata:
+  author: xulingyue8
+  version: "1.0.0"
 ---
 
 # x-prompt
@@ -247,7 +251,7 @@ description: Refine vague or incomplete user prompts into precise, high-standard
 - 是否需要风险提示与下一步行动
 
 【质量要求】
-- 结论必须有依据，禁止无空判断
+- 结论必须有依据，禁止无依据判断
 - 区分「事实」与「推断」
 - 信息不足时明确标注
 
