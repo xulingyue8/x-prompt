@@ -53,7 +53,7 @@
 
 ```bash
 # Claude Code 示例
-git clone https://github.com/YOUR_USERNAME/x-prompt.git ~/.claude/skills/x-prompt
+git clone https://github.com/xulingyue8/x-prompt.git ~/.claude/skills/x-prompt
 
 # 或手动复制 SKILL.md 到对应 skills 目录
 ```
